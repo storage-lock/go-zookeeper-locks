@@ -4,8 +4,9 @@ go 1.23
 
 require (
 	github.com/go-zookeeper/zk v1.0.4
-	github.com/storage-lock/go-storage v0.1.1
-	github.com/storage-lock/go-storage-lock v0.3.2
+	github.com/golang-infrastructure/go-iterator v0.0.0-20230524171120-56988a9b127c
+	github.com/storage-lock/go-storage v0.2.0
+	github.com/storage-lock/go-storage-lock v0.3.8
 	github.com/storage-lock/go-storage-lock-factory v0.1.0
 	github.com/storage-lock/go-zookeeper-storage v0.1.0
 	github.com/stretchr/testify v1.11.1
@@ -14,7 +15,6 @@ require (
 require (
 	github.com/davecgh/go-spew v1.1.1 // indirect
 	github.com/golang-infrastructure/go-goroutine-id v0.0.0-20230917075314-f1af231c0b06 // indirect
-	github.com/golang-infrastructure/go-iterator v0.0.0-20230524171120-56988a9b127c // indirect
 	github.com/golang-infrastructure/go-pointer v0.0.5 // indirect
 	github.com/golang-infrastructure/go-reflect-utils v0.0.0-20221130143747-965ef2eb09c3 // indirect
 	github.com/google/uuid v1.6.0 // indirect
